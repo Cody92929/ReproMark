@@ -1,0 +1,51 @@
+{
+  "benchmark": {
+    "title": "Search performance",
+    "dataset_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "procedure_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "requirements": [
+      "Complete three warm runs and record median latency."
+    ],
+    "metrics": {
+      "latency": 8,
+      "recall": 0
+    },
+    "witnesses": [
+      "0x1111111111111111111111111111111111111111",
+      "0x2222222222222222222222222222222222222222"
+    ],
+    "minimum_reruns": 2,
+    "submit_seconds": 180,
+    "review_seconds": 300
+  },
+  "baseline": {
+    "artifact_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "readings": {
+      "latency": 100,
+      "recall": 900
+    },
+    "evidence": [
+      "Run logs record three warm runs and the median latency."
+    ]
+  },
+  "rerun_a": {
+    "artifact_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "readings": {
+      "latency": 108,
+      "recall": 900
+    },
+    "evidence": [
+      "Replication log records three warm runs and the median."
+    ]
+  },
+  "rerun_b": {
+    "artifact_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "readings": {
+      "latency": 100,
+      "recall": 899
+    },
+    "evidence": [
+      "Independent rerun log records three warm runs and the median."
+    ]
+  }
+}
